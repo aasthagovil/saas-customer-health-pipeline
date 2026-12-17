@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_saas
+    database: SAAS_ANALYTICS_DB
+    schema: RAW
+    tables:
+      - name: support_tickets

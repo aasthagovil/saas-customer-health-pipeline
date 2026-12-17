@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: fct_customer_health
+    description: "Customer-level support health and churn risk scored by Snowflake Cortex."
+    columns:
+      - name: customer_id
+        description: "Unique identifier for the customer."
+        tests:
+          - unique
+          - not_null
+      - name: customer_health_status
+        description: "Flag indicating whether the customer is At Risk or Healthy."
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['At Risk', 'Healthy']

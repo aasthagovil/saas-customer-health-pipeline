@@ -1,0 +1,8 @@
+other_services:
+  object_manager: True
+  query_manager: True
+
+sql_statement_permissions:
+  - Select: True
+  - Describe: True
+  - Show: True

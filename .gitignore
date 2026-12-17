@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+.cursor/mcp.json
+saas_dbt/target/
+saas_dbt/logs/
+saas_dbt/dbt_packages/
+logs/
